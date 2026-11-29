@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="288dp"
+    android:height="288dp"
+    android:viewportWidth="288"
+    android:viewportHeight="288">
+
+    <!--
+      Dedicated 100% Vector Android 12+ Splash Screen Icon.
+      Maps the 108x108 Golden Spire (outer diameter 55.2) by 2.55x -> 140.8dp centered
+      at (144, 144), comfortably inside the 160dp circular safe zone of 288dp splash canvas.
+      Zero raster scaling / zero pixelation at any screen density.
+    -->
+    <group
+        android:translateX="6.3"
+        android:translateY="6.3"
+        android:scaleX="2.55"
+        android:scaleY="2.55">
+
+        <path
+            android:pathData="M63.21,27.98 A27.6,27.6 0 1,1 44.79,27.98"
+            android:strokeColor="#3810131A"
+            android:strokeWidth="1.45"
+            android:strokeLineCap="round" />
+
+        <path
+            android:pathData="M36.94,58.2 A17.06,17.06 0 1,0 71.06,58.2 A17.06,17.06 0 1,0 36.94,58.2 Z"
+            android:strokeColor="#73475061"
+            android:strokeWidth="1.4" />
+
+        <path
+            android:pathData="M37.6,75.3 L52.17,29.72 Q54.0,24.0 55.83,29.72 L70.4,75.3"
+            android:strokeColor="#FF10131A"
+            android:strokeWidth="3.6"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+
+        <path
+            android:pathData="M31.6,56.2 L40.12,71.11 Q42.8,75.8 45.25,70.99 L51.55,58.61 Q54.0,53.8 56.45,58.61 L62.75,70.99 Q65.2,75.8 67.88,71.11 L76.4,56.2"
+            android:strokeColor="#FF475061"
+            android:strokeWidth="3.1"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+
+        <path
+            android:pathData="M52.25,81.6 A1.75,1.75 0 1,0 55.75,81.6 A1.75,1.75 0 1,0 52.25,81.6 Z"
+            android:fillColor="#FF475061" />
+        <path
+            android:pathData="M24.95,54.0 A1.45,1.45 0 1,0 27.85,54.0 A1.45,1.45 0 1,0 24.95,54.0 Z"
+            android:fillColor="#4510131A" />
+        <path
+            android:pathData="M80.15,54.0 A1.45,1.45 0 1,0 83.05,54.0 A1.45,1.45 0 1,0 80.15,54.0 Z"
+            android:fillColor="#4510131A" />
+    </group>
+</vector>
